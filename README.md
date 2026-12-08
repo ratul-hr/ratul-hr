@@ -38,7 +38,7 @@
 <br/>
 <div align="center">
 
-![RIAD](RHR_Gitartwork.gif)
+![RIAD](RHR_Anime.gif)
 
 </div>
 
